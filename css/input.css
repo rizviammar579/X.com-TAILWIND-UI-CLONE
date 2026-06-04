@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .black-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .black-scrollbar::-webkit-scrollbar-track {
+    background: #000000;
+  }
+
+  .black-scrollbar::-webkit-scrollbar-thumb {
+    background: #52525b;
+    border-radius: 9999px;
+  }
+
+  .black-scrollbar {
+    scrollbar-width: auto;
+    scrollbar-color: #52525b #000000;
+  }
+}
+
+@theme {
+
+  --font-inter: "Inter", sans-serif;
+  --breakpoint-rs: 1350px;
+  --breakpoint-ss: 1500px;
+  --breakpoint-ls: 1350px;
+  --breakpoint-lss: 1050px;
+  --breakpoint-ph: 950px;
+  --breakpoint-rh: 1170px;
+  --breakpoint-sh: 900px;
+  --breakpoint-th: 720px;
+  --breakpoint-mh: 560px;
+  --breakpoint-zh: 500px;
+  --breakpoint-fh: 450px;
+  --breakpoint-nh: 350px;
+  --breakpoint-kh: 1650px;
+  --breakpoint-jh: 380px;
+  
+}

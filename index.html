@@ -1,0 +1,1460 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home / X</title>
+  <link rel="icon" href="assets/favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link href="./css/output.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-black text-white flex rh:justify-center font-inter h-screen overflow-hidden">
+
+  <div class="hidden  zh:block w-[10%] th:w-[30%]  sh:w-[40%]  rs:w-[40%] h-screen">
+
+    <div class="first flex th:justify-end ss:justify-end ">
+
+      <ul class="space-y-0.5 p-1 th:p-3.5 w-[100%] kh:w-[80%] hover:cursor-pointer">
+        <li class="rounded-full hover:bg-zinc-900 hover:cursor-pointer w-fit p-2.5">
+          <span class="rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-[30px]">
+              <path
+                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z" />
+            </svg>
+          </span>
+
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 16 16">
+              <path
+                d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L8.707 1.5z" />
+              <path d="M8 3.293l6 6V13.5A1.5 1.5 0 0 1 12.5 15h-9A1.5 1.5 0 0 1 2 13.5V9.293z" />
+            </svg>
+          </span>
+          <span class="text-[20px] font-bold hidden th:block">
+            Home
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-search"
+              viewBox="0 0 16 16">
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Explore
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-bell"
+              viewBox="0 0 16 16">
+              <path
+                d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Notifications
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-person-plus"
+              viewBox="0 0 16 16">
+              <path
+                d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H1s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C9.516 10.68 8.289 10 6 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z" />
+              <path fill-rule="evenodd"
+                d="M13.5 5a.5.5 0 0 1 .5.5V7h1.5a.5.5 0 0 1 0 1H14v1.5a.5.5 0 0 1-1 0V8h-1.5a.5.5 0 0 1 0-1H13V5.5a.5.5 0 0 1 .5-.5" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Follow
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-chat"
+              viewBox="0 0 16 16">
+              <path
+                d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Chat
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor" class="text-white w-8 h-8">
+              <path
+                d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Grok
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-bookmark"
+              viewBox="0 0 16 16">
+              <path
+                d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Bookmarks
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7">
+              <path
+                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Premium
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-person"
+              viewBox="0 0 16 16">
+              <path
+                d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            Profile
+          </span>
+        </li>
+
+        <li
+          class="w-fit flex items-center p-2.5 th:pl-4 th:pr-4 justify-center rounded-full hover:bg-zinc-900 hover:cursor-pointer space-x-5">
+          <span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 -960 960 960" width="24px"
+              fill="#e3e3e3">
+              <path
+                d="M322.5-437.5Q340-455 340-480t-17.5-42.5Q305-540 280-540t-42.5 17.5Q220-505 220-480t17.5 42.5Q255-420 280-420t42.5-17.5Zm200 0Q540-455 540-480t-17.5-42.5Q505-540 480-540t-42.5 17.5Q420-505 420-480t17.5 42.5Q455-420 480-420t42.5-17.5Zm200 0Q740-455 740-480t-17.5-42.5Q705-540 680-540t-42.5 17.5Q620-505 620-480t17.5 42.5Q655-420 680-420t42.5-17.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z" />
+            </svg>
+          </span>
+          <span class="text-[20px] hidden th:block">
+            More
+          </span>
+        </li>
+
+        <li>
+          <button class="bg-white text-black font-bold rounded-full text-[16px] p-3  pl-14 pr-14
+             hover:cursor-pointer hover:bg-gray-100 mt-0.5 hidden th:block">Post</button>
+        </li>
+
+        <li
+          class="w-fit flex  rounded-full hover:bg-zinc-900 hover:cursor-pointer mt-2.5 space-x-2 th:p-3 flex-col rs:flex-row">
+          <span>
+            <img src="assets/WhatsApp Image 2026-06-02 at 12.21.27 PM.jpeg" alt="" class="h-12 w-12 rounded-full">
+          </span>
+          <span class="flex flex-col text-[14px] justify-center items-center hidden th:block">
+            <div class="font-bold">AMMAR RIZVI</div>
+            <div class="text-gray-500">@AMMAR_RIZVI_amr</div>
+          </span>
+          <span class="hidden rs:block">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-three-dots"
+              viewBox="0 0 16 16">
+              <path
+                d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+            </svg>
+          </span>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+  <div
+    class="second w-fit  border border-x-[1px] border-y-0 border-zinc-600 overflow-y-scroll no-scrollbar overflow-x-hidden">
+
+    <ul>
+
+      <li
+        class="font-bold flex justify-around items-center border-b border-b-[1px] border-zinc-500 hover:cursor-pointer">
+        <div class="pt-3 pb-3 flex flex-col items-center justify-center w-[50%] hover:cursor-pointer hover:bg-zinc-900">
+          <div>For you</div>
+          <div class="w-[70px] border-b border-b-[5px]  border-sky-600 rounded-full relative bottom-[-12px]"></div>
+        </div>
+        <div class="text-gray-500 w-[50%] pt-3 pb-3 hover:cursor-pointer hover:bg-zinc-900 flex justify-center">
+          Following</div>
+      </li>
+
+      <li class="border-b border-b-[1px] border-zinc-500 p-4 space-y-4 h-fit">
+        <div class="flex gap-3 items-center ">
+          <div><img src="assets/WhatsApp Image 2026-06-02 at 12.21.27 PM.jpeg" alt=""
+              class="h-10 w-10 rounded-full hover:cursor-pointer"></div>
+          <div class="text-gray-500 text-[18px]">What's happening?</div>
+        </div>
+
+        <div class="flex flex-col mh:flex-row justify-between mh:pl-10 items-center gap-2">
+
+          <div class="flex w-full zh:gap-0.5 items-center justify-around">
+
+            <span>
+              <div class="group p-0.5 zh:p-2.5 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" fill="#6B7280"
+                  class="bi bi-image group-hover:fill-gray-300" viewBox="0 0 16 16">
+                  <path d="M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0" />
+                  <path
+                    d="M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1z" />
+                </svg>
+              </div>
+            </span>
+
+
+
+            <span>
+              <div class="group p-0.5 zh:p-2.5 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" fill="#6B7280"
+                  class=" group-hover:fill-gray-300" viewBox="0 -960 960 960">
+                  <path
+                    d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm240-160h60v-240h-60v240Zm-160 0h80q17 0 28.5-11.5T400-400v-80h-60v60h-40v-120h100v-20q0-17-11.5-28.5T360-600h-80q-17 0-28.5 11.5T240-560v160q0 17 11.5 28.5T280-360Zm280 0h60v-80h80v-60h-80v-40h120v-60H560v240ZM200-200v-560 560Z" />
+                </svg>
+              </div>
+            </span>
+
+
+            <span>
+
+              <div class="group p-0.5 zh:p-2 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                  class="text-gray-500 w-6 h-6 group-hover:text-gray-300">
+                  <path
+                    d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+                </svg>
+              </div>
+
+            </span>
+
+            <span>
+
+              <div class="group p-0.5 zh:p-2 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" class="group-hover:fill-gray-300"
+                  viewBox="0 -960 960 960" width="24px" fill="#6B7280">
+                  <path
+                    d="M480-560h200v-80H480v80Zm0 240h200v-80H480v80Zm-63.5-223.5Q440-567 440-600t-23.5-56.5Q393-680 360-680t-56.5 23.5Q280-633 280-600t23.5 56.5Q327-520 360-520t56.5-23.5Zm0 240Q440-327 440-360t-23.5-56.5Q393-440 360-440t-56.5 23.5Q280-393 280-360t23.5 56.5Q327-280 360-280t56.5-23.5ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z" />
+                </svg>
+              </div>
+
+            </span>
+
+            <span>
+              <div class="group p-0.5 zh:p-2.5 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" fill="#6B7280"
+                  class="bi bi-emoji-smile group-hover:fill-gray-300" viewBox="0 0 16 16">
+                  <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                  <path
+                    d="M4.285 9.567a.5.5 0 0 1 .683.183A3.5 3.5 0 0 0 8 11.5a3.5 3.5 0 0 0 3.032-1.75.5.5 0 1 1 .866.5A4.5 4.5 0 0 1 8 12.5a4.5 4.5 0 0 1-3.898-2.25.5.5 0 0 1 .183-.683M7 6.5C7 7.328 6.552 8 6 8s-1-.672-1-1.5S5.448 5 6 5s1 .672 1 1.5m4 0c0 .828-.448 1.5-1 1.5s-1-.672-1-1.5S9.448 5 10 5s1 .672 1 1.5" />
+                </svg>
+              </div>
+            </span>
+
+            <span>
+              <div class="group p-0.5 zh:p-2.5 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" class="group-hover:fill-gray-300"
+                  viewBox="0 -960 960 960" width="24px" fill="#6B7280">
+                  <path
+                    d="M200-640h560v-80H200v80Zm0 0v-80 80Zm0 560q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v227q-19-9-39-15t-41-9v-43H200v400h252q7 22 16.5 42T491-80H200Zm378.5-18.5Q520-157 520-240t58.5-141.5Q637-440 720-440t141.5 58.5Q920-323 920-240T861.5-98.5Q803-40 720-40T578.5-98.5ZM787-145l28-28-75-75v-112h-40v128l87 87Z" />
+                </svg>
+              </div>
+            </span>
+
+
+            <span>
+              <div class="group p-0.5 zh:p-2.5 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#6B7280"
+                  class="bi bi-geo-alt group-hover:fill-gray-300" viewBox="0 0 16 16">
+                  <path
+                    d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                  <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                </svg>
+              </div>
+            </span>
+            <span>
+              <div class="group p-0.5 zh:p-2 rounded-full hover:bg-zinc-900 hover:cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" class=" group-hover:fill-gray-300"
+                  viewBox="0 -960 960 960" width="24px" fill="#6B7280">
+                  <path
+                    d="M200-80v-760h640l-80 200 80 200H280v360h-80Zm80-440h442l-48-120 48-120H280v240Zm0 0v-240 240Z" />
+                </svg>
+              </div>
+
+            </span>
+
+
+          </div>
+          <div>
+            <button class="bg-gray-200 opacity-40 text-black font-bold p-1 rounded-full pr-4 pl-4">Post</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="flex justify-center items-center border-b border-b-[1px] border-zinc-500">
+        <div class="text-sky-500 mt-4 mb-4 hover:cursor-pointer">
+          Show 420 posts
+        </div>
+      </li>
+
+
+
+
+
+      <li class="flex flex-col p-3.5 hover:cursor-pointer border-b border-b-[1px] border-zinc-500 pb-7">
+
+
+        <div class="top flex justify-between">
+
+          <div class="flex justify-center gap-2">
+            <div>
+              <img class="rounded-full w-11 h-11 hover:cursor-pointer"
+                src="https://pbs.twimg.com/profile_images/1754729236110114816/6rgsMkmk_bigger.jpg" alt="">
+            </div>
+
+
+            <div class="flex gap-0.5 flex-wrap">
+              <div class="text-[15px] font-bold hover:underline">Cedar You</div>
+              <div>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#0EA5E9">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[15px] text-gray-500">@our_decay·13h</div>
+            </div>
+
+
+          </div>
+
+
+          <div class="flex items-center">
+
+            <span
+              class="hidden fh:block group hover:text-sky-500 hover:bg-gray-900 hover:cursor-pointer rounded-full p-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                class="text-gray-500 w-6 h-6 group-hover:text-sky-500">
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+              </svg>
+            </span>
+            <span class="text-gray-500 hover:bg-gray-900 rounded-full p-2 hover:text-sky-500 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+
+
+
+        </div>
+
+        <div class="relative left-5 top-[20px] jh:left-13 jh:top[-30px] flex flex-col gap-3  w-[85%]">
+          <div class="content">The seasons from my bedroom window</div>
+
+          <div class="grid grid-cols-2 ">
+            <span><img class="border border-[2px] border-black rounded-tl-2xl object-cover w-full h-[164px]"
+                src="https://pbs.twimg.com/media/HJ1rklBXcAANfRi?format=jpg&name=small" alt=""></span>
+            <span><img class="border border-[2px] border-black rounded-tr-2xl object-cover w-full h-[164px]"
+                src="https://pbs.twimg.com/media/HJ1rklRXYAA2T4N?format=jpg&name=small" alt=""></span>
+            <span><img class="border border-[2px] border-black rounded-bl-2xl object-cover w-full h-[164px]"
+                src="https://pbs.twimg.com/media/HJ1rklLXoAEZ1FA?format=jpg&name=small" alt=""></span>
+            <span><img class="border border-[2px] border-black rounded-br-2xl object-cover w-full h-[164px]"
+                src="https://pbs.twimg.com/media/HJ1rklGXcAA3lCF?format=jpg&name=small" alt=""></span>
+
+
+
+          </div>
+
+          <div class="flex justify-around mt-2">
+
+            <div class=" group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280"
+                  class="bi bi-chat group-hover:fill-sky-500 " viewBox="0 0 16 16">
+                  <path
+                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-sky-500 relative left-[-5px]">190</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-emerald-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280" viewBox="0 0 24 24"
+                  class=" group-hover:fill-emerald-700">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-emerald-700 relative left-[-5px]">6.9K</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-pink-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-pink-500">
+                  <path
+                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-pink-500 relative left-[-5px]">69K</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-sky-500">
+                  <path
+                    d="M160-200h160v-320H160v320Zm240 0h160v-560H400v560Zm240 0h160v-240H640v240ZM80-120v-480h240v-240h320v320h240v400H80Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500  group-hover:text-sky-500 relative left-[-5px]">758K</span>
+            </div>
+            <div class="flex justify-center items-center gap-1">
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#6B7280"
+                  class="bi bi-bookmark group-hover:fill-sky-500" viewBox="0 0 16 16">
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+                </svg>
+              </span>
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px"
+                  fill="#6B7280" class="group-hover:fill-sky-500">
+                  <path
+                    d="M440-320v-326L336-542l-56-58 200-200 200 200-56 58-104-104v326h-80ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+                </svg>
+              </span>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </li>
+
+
+
+      <li class="flex flex-col p-3.5 hover:cursor-pointer border-b border-b-[1px] border-zinc-500 pb-7">
+
+
+        <div class="top flex justify-start nh:justify-between">
+
+          <div class="flex justify-center gap-2">
+            <div>
+              <img class="rounded-xl w-11 h-11 hover:cursor-pointer"
+                src="https://pbs.twimg.com/profile_images/1847280770743750656/0DkLNOPG_bigger.jpg" alt="">
+            </div>
+
+
+            <div class="flex gap-0.5 flex-wrap">
+              <div class="text-[15px] font-bold hover:underline">The Economist</div>
+              <div>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#FFD400">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[15px] text-gray-500">@TheEconomist·5h</div>
+            </div>
+
+
+          </div>
+
+
+          <div class="flex items-center">
+
+            <span
+              class="hidden fh:block group hover:text-sky-500 hover:bg-gray-900 hover:cursor-pointer rounded-full p-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                class="text-gray-500 w-6 h-6 group-hover:text-sky-500">
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+              </svg>
+            </span>
+            <span class="text-gray-500 hover:bg-gray-900 rounded-full p-2 hover:text-sky-500 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+
+
+
+        </div>
+
+        <div class="relative left-5 top-[20px] jh:left-13 jh:top[-30px] flex flex-col gap-3  w-[85%]">
+          <div class="content">Many more students may find themselves relying on AI to qualify for a profession
+            increasingly threatened by it. Curious as to why? Register to continue reading (it’s free):
+            <a href="https://www.economist.com/" class="text-sky-500 hover:underline">econ.st/4fVg0Rq</a>
+          </div>
+
+          <div class="w-[70%vw]">
+            <img class="rounded-2xl" src="https://pbs.twimg.com/media/HJ4mo-QW4AA1y6W?format=jpg&name=small" alt="">
+          </div>
+
+          <div class="flex justify-between mt-2">
+
+            <div class=" group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280"
+                  class="bi bi-chat group-hover:fill-sky-500 " viewBox="0 0 16 16">
+                  <path
+                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-sky-500 relative left-[-5px]">13</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-emerald-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280" viewBox="0 0 24 24"
+                  class=" group-hover:fill-emerald-700">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-emerald-700 relative left-[-5px]">19</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-pink-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-pink-500">
+                  <path
+                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-pink-500 relative left-[-5px]">52</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-sky-500">
+                  <path
+                    d="M160-200h160v-320H160v320Zm240 0h160v-560H400v560Zm240 0h160v-240H640v240ZM80-120v-480h240v-240h320v320h240v400H80Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500  group-hover:text-sky-500 relative left-[-5px]">21K</span>
+            </div>
+            <div class="flex justify-center items-center gap-1">
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#6B7280"
+                  class="bi bi-bookmark group-hover:fill-sky-500" viewBox="0 0 16 16">
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+                </svg>
+              </span>
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px"
+                  fill="#6B7280" class="group-hover:fill-sky-500">
+                  <path
+                    d="M440-320v-326L336-542l-56-58 200-200 200 200-56 58-104-104v326h-80ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+                </svg>
+              </span>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </li>
+
+
+      <li class="flex flex-col p-3.5 hover:cursor-pointer border-b border-b-[1px] border-zinc-500 pb-7">
+
+
+        <div class="top flex justify-between">
+
+          <div class="flex justify-center gap-2">
+            <div>
+              <img class="rounded-full w-11 h-11 hover:cursor-pointer"
+                src="https://pbs.twimg.com/profile_images/1970077566079012864/XkN8mze2_bigger.jpg" alt="">
+            </div>
+
+
+            <div class="flex gap-0.5 flex-wrap">
+              <div class="text-[15px] font-bold hover:underline">Philosophy Of Physics</div>
+              <div>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#0EA5E9">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[15px] text-gray-500">@PhilosophyOfPhy.7h</div>
+            </div>
+
+
+          </div>
+
+
+          <div class="flex items-center">
+
+            <span
+              class="hidden fh:block group hover:text-sky-500 hover:bg-gray-900 hover:cursor-pointer rounded-full p-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                class="text-gray-500 w-6 h-6 group-hover:text-sky-500">
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+              </svg>
+            </span>
+            <span class="text-gray-500 hover:bg-gray-900 rounded-full p-2 hover:text-sky-500 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+
+
+
+        </div>
+
+        <div class="relative left-5 top-[20px] jh:left-13 jh:top[-30px] flex flex-col gap-3  w-[85%]">
+          <div class="content">Physicists have mathematically proven that information can be transmitted to the past
+            without triggering reality-shattering paradoxes.
+            <br><br>
+            By using quantum filters to automatically delete self-contradictory timelines, the new model turns time
+            travel from a science fiction trope into a rigid physical blueprint.
+          </div>
+
+          <div class="w-[70%vw]">
+
+            <img src="https://pbs.twimg.com/media/HJ4HxLta4AE0hKc?format=jpg&name=small" alt="" class="rounded-2xl">
+
+
+
+          </div>
+
+          <div class="flex justify-between mt-2">
+
+            <div class=" group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280"
+                  class="bi bi-chat group-hover:fill-sky-500 " viewBox="0 0 16 16">
+                  <path
+                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-sky-500 relative left-[-5px]">9</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-emerald-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280" viewBox="0 0 24 24"
+                  class=" group-hover:fill-emerald-700">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-emerald-700 relative left-[-5px]">22</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-pink-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-pink-500">
+                  <path
+                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-pink-500 relative left-[-5px]">68</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-sky-500">
+                  <path
+                    d="M160-200h160v-320H160v320Zm240 0h160v-560H400v560Zm240 0h160v-240H640v240ZM80-120v-480h240v-240h320v320h240v400H80Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500  group-hover:text-sky-500 relative left-[-5px]">3.1K</span>
+            </div>
+            <div class="flex justify-center items-center gap-1">
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#6B7280"
+                  class="bi bi-bookmark group-hover:fill-sky-500" viewBox="0 0 16 16">
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+                </svg>
+              </span>
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px"
+                  fill="#6B7280" class="group-hover:fill-sky-500">
+                  <path
+                    d="M440-320v-326L336-542l-56-58 200-200 200 200-56 58-104-104v326h-80ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+                </svg>
+              </span>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </li>
+
+      <li class="flex flex-col p-3.5 hover:cursor-pointer border-b border-b-[1px] border-zinc-500 pb-7">
+
+
+        <div class="top flex justify-between">
+
+          <div class="flex justify-center gap-2">
+            <div>
+              <img class="rounded-full w-11 h-11 hover:cursor-pointer"
+                src="https://pbs.twimg.com/profile_images/2011663865151700994/11Kxg5Rn_bigger.jpg" alt="">
+            </div>
+
+
+            <div class="flex gap-0.5 flex-wrap">
+              <div class="text-[15px] font-bold hover:underline">Mathematica</div>
+              <div>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#0EA5E9">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[15px] text-gray-500">@mathematica.16h</div>
+            </div>
+
+
+          </div>
+
+
+          <div class="flex items-center">
+
+            <span
+              class="hidden fh:block group hover:text-sky-500 hover:bg-gray-900 hover:cursor-pointer rounded-full p-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                class="text-gray-500 w-6 h-6 group-hover:text-sky-500">
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+              </svg>
+            </span>
+            <span class="text-gray-500 hover:bg-gray-900 rounded-full p-2 hover:text-sky-500 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+
+
+
+        </div>
+
+        <div class="relative left-5 top-[20px] jh:left-13 jh:top[-30px] flex flex-col gap-3  w-[85%]">
+          <div class="content">Either mathematics is too big for the human mind, or the human mind is more than a
+            machine.
+            <br><br>
+            - Kurt Gödel
+          </div>
+
+          <div class="w-[75%]">
+            <img class="rounded-2xl" src="https://pbs.twimg.com/media/HJ0qHhfaYAEcCtx?format=jpg&name=small" alt="">
+          </div>
+
+          <div class="flex justify-between mt-2">
+
+            <div class=" group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280"
+                  class="bi bi-chat group-hover:fill-sky-500 " viewBox="0 0 16 16">
+                  <path
+                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-sky-500 relative left-[-5px]">4</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-emerald-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280" viewBox="0 0 24 24"
+                  class=" group-hover:fill-emerald-700">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-emerald-700 relative left-[-5px]">27</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-pink-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-pink-500">
+                  <path
+                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-pink-500 relative left-[-5px]">108</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-sky-500">
+                  <path
+                    d="M160-200h160v-320H160v320Zm240 0h160v-560H400v560Zm240 0h160v-240H640v240ZM80-120v-480h240v-240h320v320h240v400H80Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500  group-hover:text-sky-500 relative left-[-5px]">3K</span>
+            </div>
+            <div class="flex justify-center items-center gap-1">
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#6B7280"
+                  class="bi bi-bookmark group-hover:fill-sky-500" viewBox="0 0 16 16">
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+                </svg>
+              </span>
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px"
+                  fill="#6B7280" class="group-hover:fill-sky-500">
+                  <path
+                    d="M440-320v-326L336-542l-56-58 200-200 200 200-56 58-104-104v326h-80ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+                </svg>
+              </span>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </li>
+
+      <li class="flex flex-col p-3.5 hover:cursor-pointer border-b border-b-[1px] border-zinc-500 pb-7">
+
+
+        <div class="top flex justify-between">
+
+          <div class="flex justify-center gap-2">
+            <div>
+              <img class="rounded-full w-11 h-11 hover:cursor-pointer"
+                src="https://pbs.twimg.com/profile_images/1786861512293789696/gYjaEvP4_bigger.jpg" alt="">
+            </div>
+
+
+            <div class="flex gap-0.5 flex-wrap">
+              <div class="text-[15px] font-bold hover:underline">InterestingSTEM</div>
+              <div>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#0EA5E9">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[15px] text-gray-500">@InterestingSTEM.3h</div>
+            </div>
+
+
+          </div>
+
+
+          <div class="flex items-center">
+
+            <span
+              class="hidden fh:block group hover:text-sky-500 hover:bg-gray-900 hover:cursor-pointer rounded-full p-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                class="text-gray-500 w-6 h-6 group-hover:text-sky-500">
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+              </svg>
+            </span>
+            <span class="text-gray-500 hover:bg-gray-900 rounded-full p-2 hover:text-sky-500 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+
+
+
+        </div>
+
+        <div class="relative left-5 top-[20px] jh:left-13 jh:top[-30px] flex flex-col gap-3  w-[85%]">
+          <div class="content">NASA scientists with their board of calculations, 1957.
+          </div>
+
+          <div class="w-[70%]">
+            <img class="rounded-2xl" src="https://pbs.twimg.com/media/HJ5KeOCWsAEq-xb?format=jpg&name=small" alt="">
+          </div>
+
+          <div class="flex justify-between mt-2">
+
+            <div class=" group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280"
+                  class="bi bi-chat group-hover:fill-sky-500 " viewBox="0 0 16 16">
+                  <path
+                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-sky-500 relative left-[-5px]">3</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-emerald-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280" viewBox="0 0 24 24"
+                  class=" group-hover:fill-emerald-700">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-emerald-700 relative left-[-5px]">8</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-pink-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-pink-500">
+                  <path
+                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-pink-500 relative left-[-5px]">34</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-sky-500">
+                  <path
+                    d="M160-200h160v-320H160v320Zm240 0h160v-560H400v560Zm240 0h160v-240H640v240ZM80-120v-480h240v-240h320v320h240v400H80Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500  group-hover:text-sky-500 relative left-[-5px]">2.4K</span>
+            </div>
+            <div class="flex justify-center items-center gap-1">
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#6B7280"
+                  class="bi bi-bookmark group-hover:fill-sky-500" viewBox="0 0 16 16">
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+                </svg>
+              </span>
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px"
+                  fill="#6B7280" class="group-hover:fill-sky-500">
+                  <path
+                    d="M440-320v-326L336-542l-56-58 200-200 200 200-56 58-104-104v326h-80ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+                </svg>
+              </span>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </li>
+
+      <li class="flex flex-col p-3.5 hover:cursor-pointer border-b border-b-[1px] border-zinc-500 pb-7">
+
+
+        <div class="top flex justify-between">
+
+          <div class="flex justify-center gap-2">
+            <div>
+              <img class="rounded-full w-11 h-11 hover:cursor-pointer"
+                src="https://pbs.twimg.com/profile_images/1763165205020696576/3uRgf_U__bigger.jpg" alt="">
+            </div>
+
+
+            <div class="flex gap-0.5 flex-wrap">
+              <div class="text-[15px] font-bold hover:underline">University of Oxford</div>
+              <div>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#0EA5E9">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[15px] text-gray-500">@UniofOxford.8h</div>
+            </div>
+
+
+          </div>
+
+
+          <div class="flex items-center">
+
+            <span
+              class="hidden fh:block group hover:text-sky-500 hover:bg-gray-900 hover:cursor-pointer rounded-full p-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor"
+                class="text-gray-500 w-6 h-6 group-hover:text-sky-500">
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+              </svg>
+            </span>
+            <span class="text-gray-500 hover:bg-gray-900 rounded-full p-2 hover:text-sky-500 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+
+
+
+        </div>
+
+        <div class="relative left-5 top-[20px] jh:left-13 jh:top[-30px] flex flex-col gap-3  w-[85%]">
+          <div class="content">Strange winds on distant worlds have revealed the strongest evidence yet that some
+            exoplanets may be magnetic 🪐
+            <br><br>
+            By measuring winds travelling at up to 25,000 km/h, researchers - including
+            <a href="https://x.com/oxfordphysics" class="text-sky-500 hover:underline">@oxfordphysics</a>
+            - have uncovered clues to magnetic fields beyond our Solar System ⬇️
+            <br>
+            <a href="https://www.ox.ac.uk/" class="text-sky-500 hover:underline">ox.ac.uk/news/2026-06-0...
+            </a>
+          </div>
+
+          <div class="w-[70%]">
+            <img class="rounded-2xl" src="https://pbs.twimg.com/media/HJ4E_cgWQAArmKk?format=jpg&name=small" alt="">
+          </div>
+
+          <div class="flex justify-between mt-2">
+
+            <div class=" group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280"
+                  class="bi bi-chat group-hover:fill-sky-500 " viewBox="0 0 16 16">
+                  <path
+                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-sky-500 relative left-[-5px]">3</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-emerald-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#6B7280" viewBox="0 0 24 24"
+                  class=" group-hover:fill-emerald-700">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-emerald-700 relative left-[-5px]">17</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-pink-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-pink-500">
+                  <path
+                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500 group-hover:text-pink-500 relative left-[-5px]">45</span>
+            </div>
+            <div class="group flex justify-center items-center">
+              <span class="p-2 rounded-full group-hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                  fill="#6B7280" class=" group-hover:fill-sky-500">
+                  <path
+                    d="M160-200h160v-320H160v320Zm240 0h160v-560H400v560Zm240 0h160v-240H640v240ZM80-120v-480h240v-240h320v320h240v400H80Z" />
+                </svg>
+              </span>
+              <span class="text-[13px] text-gray-500  group-hover:text-sky-500 relative left-[-5px]">3.4K</span>
+            </div>
+            <div class="flex justify-center items-center gap-1">
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#6B7280"
+                  class="bi bi-bookmark group-hover:fill-sky-500" viewBox="0 0 16 16">
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+                </svg>
+              </span>
+              <span class="group p-2 rounded-full  hover:bg-sky-700/20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px"
+                  fill="#6B7280" class="group-hover:fill-sky-500">
+                  <path
+                    d="M440-320v-326L336-542l-56-58 200-200 200 200-56 58-104-104v326h-80ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+                </svg>
+              </span>
+
+            </div>
+          </div>
+        </div>
+
+
+
+      </li>
+
+    </ul>
+
+  </div>
+
+  <div class="third hidden w-fit rs:block rh:w-[55%] pl-7 pt-3 overflow-y-scroll black-scrollbar">
+
+    <ul class="w-[75%] space-y-4 relative">
+      <li
+        class="flex border border-[1px] rounded-full p-2 pt-3 pb-3 border-zinc-600 space-x-2.5 items-center sticky top-0 bg-black">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="#6b7280" class="bi bi-search"
+          viewBox="0 0 16 16">
+          <path
+            d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+        </svg>
+        <input type="text" placeholder="Search" class="text-[14px] w-auto outline-none">
+      </li>
+      <li class="flex flex-col border border-[1px] rounded-2xl p-4 border-zinc-600 space-y-2 ">
+
+        <div class="flex space-x-3 items-center">
+          <span class="font-bold text-[22px]">Subscribe to Premium</span>
+          <span class="bg-green-900 text-emerald-300 rounded-md p-0.5 pr-2 pl-2 text-[13px]">50%off</span>
+        </div>
+        <div class="w-fit">
+          <p class="text-[15px]">Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</p>
+        </div>
+        <div>
+          <button
+            class="bg-sky-500 text-white font-bold rounded-full p-1.5 pl-4 pr-4 hover:bg-sky-600 hover:cursor-pointer">Subscribe</button>
+        </div>
+
+      </li>
+      <li class="flex flex-col border border-[1px] rounded-2xl p-4 border-zinc-600 space-y-6 ">
+        <div class="flex justify-between items-center">
+          <span class="font-bold text-[22px]">Today's News</span>
+          <span class="hover:bg-zinc-900 hover:cursor-pointer rounded-full p-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
+              <path
+                d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z" />
+            </svg>
+          </span>
+        </div>
+        <div class="hover:cursor-pointer">
+
+          <div class="text-[14px] font-bold">Captain Proposes to Fiancée After Army Aviation Graduation in Nashik</div>
+          <div class="flex space-x-3 items-center">
+            <span>
+              <img class="rounded-full" src="https://pbs.twimg.com/profile_images/1497864299/ani_mic_logo_normal.jpg"
+                alt="" width="22" height="22">
+            </span>
+            <span class="text-gray-500 text-[12px]">
+              Trending now · News · 446 posts</span>
+          </div>
+
+        </div>
+        <div class="hover:cursor-pointer">
+
+          <div class="text-[14px] font-bold">Ilaiyaraaja Celebrates 83rd Birthday with Tributes Across Tamil Nadu</div>
+          <div class="flex space-x-3 items-center">
+            <span>
+              <img class="rounded-full"
+                src="https://pbs.twimg.com/profile_images/2055118862606352384/rzi2XEd9_normal.jpg" alt="" width="22"
+                height="22">
+            </span>
+            <span class="text-gray-500 text-[12px]">
+
+              10 hours ago · Entertainment · 15.9K posts</span>
+          </div>
+
+        </div>
+        <div class="hover:cursor-pointer">
+
+          <div class="text-[14px] font-bold">Suriya's Karuppu Hits 1 Crore Footfalls in Tamil Nadu</div>
+          <div class="flex space-x-3 items-center">
+            <span>
+              <img class="rounded-full"
+                src="https://pbs.twimg.com/profile_images/717481147907776513/SVnRy_YB_normal.jpg" alt="" width="22"
+                height="22">
+            </span>
+            <span class="text-gray-500 text-[12px]">
+              Trending now · News · 446 posts</span>
+          </div>
+
+        </div>
+      </li>
+
+
+
+
+      <li class="flex flex-col border border-[1px] rounded-2xl p-4 border-zinc-600 space-y-6 ">
+        <div class="flex justify-between items-center">
+          <span class="font-bold text-[22px]">What's Happening</span>
+
+        </div>
+
+        <div class="flex flex-col hover:cursor-pointer">
+
+          <div class="group flex items-center justify-between text-[12px] w-full">
+            <span class="text-gray-500">Entertainment · Trending</span>
+            <span class="hover:bg-gray-900 rounded-full p-2.5 hover:text-sky-500">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots" viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+          <div class="font-bold text-[14px] w-full">#UchaLambaKadForever</div>
+
+        </div>
+
+        <div class="flex flex-col hover:cursor-pointer">
+
+          <div class="group flex items-center justify-between text-[12px] w-full">
+            <span class="text-gray-500">Entertainment · Trending</span>
+            <span class="group hover:bg-gray-900 rounded-full p-2.5 hover:text-sky-500">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots " viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+          <div class="font-bold text-[14px] w-full">#TheTatvaApp</div>
+
+        </div>
+
+        <div class="flex flex-col hover:cursor-pointer">
+
+          <div class="group flex items-center justify-between text-[12px] w-full">
+            <span class="text-gray-500">Trending in India</span>
+            <span class="hover:bg-gray-900 rounded-full p-2.5 hover:text-sky-500">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots " viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+          <div class="font-bold text-[14px] w-full">Silenced No More</div>
+
+        </div>
+
+        <div class="flex flex-col hover:cursor-pointer">
+
+          <div class="group flex items-center justify-between text-[12px] w-full">
+            <span class="text-gray-500">Politics · Trending</span>
+            <span class="hover:bg-gray-900 rounded-full p-2.5 hover:text-sky-500">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-three-dots " viewBox="0 0 16 16">
+                <path
+                  d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3" />
+              </svg>
+            </span>
+          </div>
+          <div class="font-bold text-[14px] w-full">#Kushinagar</div>
+
+        </div>
+
+        <div class="text-sky-500 mt-5 hover:cursor-pointer">
+          Show more
+        </div>
+
+      </li>
+
+      <li class="flex flex-col border border-[1px] rounded-2xl p-4 border-zinc-600 space-y-7 ">
+        <div class="flex justify-between items-center">
+          <span class="font-bold text-[22px]">Who to follow</span>
+
+        </div>
+
+
+
+
+
+        <div class="flex justify-between hover:cursor-pointer">
+
+          <div class="flex space-x-2">
+            <div><img class="rounded-full hover:cursor-pointer hover:opacity-90"
+                src="https://pbs.twimg.com/profile_images/1625005916558094338/C-6FCQ0A_bigger.png" alt="" width="40"
+                height="40"></div>
+
+            <div class="flex flex-col space-y-0">
+              <div class="text-[15px] font-bold hover:underline flex gap-0.5">
+                <span>Chroma</span>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#0EA5E9">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[14px] text-gray-500">@trychroma</div>
+            </div>
+          </div>
+
+          <div>
+            <button
+              class="text-black bg-white font-bold  text-[14px] rounded-full p-1.5 pr-3.5 pl-3.5 hover:cursor-pointer hover:opacity-90">Follow</button>
+          </div>
+
+        </div>
+        <div class="flex justify-between hover:cursor-pointer">
+
+          <div class="flex space-x-2">
+            <div><img class="rounded-full hover:cursor-pointer hover:opacity-90"
+                src="https://pbs.twimg.com/profile_images/1902379215774720000/hY3OS3Zz_bigger.jpg" alt="" width="40"
+                height="40"></div>
+
+            <div class="flex flex-col space-y-0">
+              <div class="text-[15px] font-bold hover:underline flex gap-0.5">
+                <span>Dust</span>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#FFD400">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[14px] text-gray-500">@DustHQ</div>
+            </div>
+          </div>
+
+          <div>
+            <button
+              class="text-black bg-white font-bold  text-[14px] rounded-full p-1.5 pr-3.5 pl-3.5 hover:cursor-pointer hover:opacity-90">Follow</button>
+          </div>
+
+        </div>
+        <div class="flex justify-between hover:cursor-pointer">
+
+          <div class="flex space-x-2">
+            <div><img class="rounded-full hover:cursor-pointer hover:opacity-90"
+                src="https://pbs.twimg.com/profile_images/1967920417760251904/0ytfduMQ_bigger.png" alt="" width="40"
+                height="40"></div>
+
+            <div class="flex flex-col space-y-0">
+              <div class="text-[15px] font-bold hover:underline flex gap-0.5">
+                <span>LlamaIndex</span>
+                <span>
+                  <svg class="text-white w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="#FFD400">
+                    <path
+                      d="M20.396 11c0-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.132-.634-.437-1.218-.882-1.687-.445-.47-1.053-.75-1.687-.882-.633-.131-1.29-.083-1.897.14-.274-.586-.706-1.084-1.246-1.438C12.275 1.819 11.646 1.604 11 1.604s-1.275.215-1.816.57c-.54.354-.972.852-1.246 1.438-.607-.223-1.264-.271-1.897-.14-.634.132-1.242.437-1.687.882-.445.469-.75 1.053-.882 1.687-.13.633-.083 1.29.14 1.897-.586.274-1.084.706-1.438 1.246C1.819 9.725 1.604 10.354 1.604 11s.215 1.275.57 1.816c.354.54.852.972 1.438 1.246-.223.607-.27 1.264-.14 1.897.132.634.437 1.218.882 1.687.445.47 1.053.75 1.687.882.633.131 1.29.083 1.897-.14.274.586.706 1.084 1.246 1.438.541.355 1.17.57 1.816.57s1.275-.215 1.816-.57c.54-.354.972-.852 1.246-1.438.607.223 1.264.271 1.897.14.634-.132 1.242-.437 1.687-.882.445-.469.75-1.053.882-1.687.13-.633.083-1.29-.14-1.897.586-.274 1.084-.706 1.438-1.246.355-.541.57-1.17.57-1.816zM9.5 14.5l-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-[14px] text-gray-500">@llama_index</div>
+            </div>
+          </div>
+
+          <div>
+            <button
+              class="text-black bg-white font-bold  text-[14px] rounded-full p-1.5 pr-3.5 pl-3.5 hover:cursor-pointer hover:opacity-90">Follow</button>
+          </div>
+
+        </div>
+
+
+
+
+        <div class="text-sky-500  hover:cursor-pointer">
+          Show more
+        </div>
+
+      </li>
+
+
+      <li class="text-gray-500 mb-25 text-[12px] space-x-4">
+        <a href="https://x.com/en/tos" class="text-[12px] hover:underline">Terms of Service</a>
+        |
+        <a href="https://x.com/en/privacy" class="text-[12px] hover:underline">Privacy Policy</a>
+        |
+        <a href="https://help.x.com/en/rules-and-policies/x-cookies" class="text-[12px] hover:underline">Cookie
+          Policy</a>
+        |
+        <a href="https://help.x.com/en/resources/accessibility" class="text-[12px] hover:underline">Accessibility</a>
+        |
+        <a href="https://business.x.com/en/help/troubleshooting/how-x-ads-work" class="text-[12px] hover:underline">Ads
+          info</a>
+        |
+
+        <a href="https://about.x.com/" class="text-[12px] hover:underline">About</a>
+        |
+
+        <a href="https://help.x.com/" class="text-[12px] hover:underline">Download the X app</a>
+        |
+
+        <a href="https://business.x.com/" class="text-[12px] hover:underline">X for Business</a>
+        |
+
+        <a href="https://developer.x.com/" class="text-[12px] hover:underline">Developers</a>
+        <span>© 2026 X Corp.</span>
+      </li>
+    </ul>
+
+    <div class="flex flex-col space-y-5 fixed bottom-3 right-5">
+      <div
+        class="border border-1 border-gray-500 w-fit p-2 rounded-2xl shadow-[0_0_15px_rgba(255,255,255,0.4)] hover:cursor-pointer hover:bg-gray-900">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 32" fill="currentColor" class="text-white w-10 h-10">
+          <path
+            d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466" />
+        </svg>
+      </div>
+      <div
+        class="border border-1 border-gray-500 w-fit p-3 rounded-2xl shadow-[0_0_15px_rgba(255,255,255,0.4)] hover:cursor-pointer hover:bg-gray-900">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-chat"
+          viewBox="0 0 16 16">
+          <path
+            d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+        </svg>
+      </div>
+    </div>
+
+  </div>
+
+
+ <script>
+
+    let middle = document.querySelector(".second")
+    let right = document.querySelector(".third")
+
+    middle.addEventListener("scroll", () => {
+
+      const max = right.scrollHeight - right.clientHeight
+      right.scrollTop = Math.min(middle.scrollTop, max)
+
+    })
+
+  </script>
+
+</body>
+
+</html>
